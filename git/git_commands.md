@@ -16,3 +16,19 @@ to start a new git project:
 ```
 git init
 ```
+
+staging:
+```
+git add <file name>/.
+```
+
+commiting:
+```
+git commit
+git commit -m "a message!"
+```
+
+how to see the history of the commitments?
+```
+git log
+```
