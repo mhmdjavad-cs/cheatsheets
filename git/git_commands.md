@@ -32,3 +32,11 @@ how to see the history of the commitments?
 ```
 git log
 ```
+
+
+### show
+you can use the command show, to see the changes and updates in each commitment:
+```
+git show <uid of the commitment>
+```
+
