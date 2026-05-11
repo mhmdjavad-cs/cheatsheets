@@ -40,3 +40,17 @@ you can use the command show, to see the changes and updates in each commitment:
 git show <uid of the commitment>
 ```
 
+
+### going back
+if a file is staged and you want to unstage it, there are two ways to do so:
+```
+git restore --staged <file name>
+git reset <file name>
+```
+
+and if you want to get back all the modifications to the last snapshot, use:
+```
+git checkout <file name>
+```
+
+
