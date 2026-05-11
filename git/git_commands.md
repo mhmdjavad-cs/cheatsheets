@@ -33,6 +33,11 @@ how to see the history of the commitments?
 git log
 ```
 
+just want to see the last like 3 commitments? use:
+```
+git show -3
+```
+
 
 ### show
 you can use the command show, to see the changes and updates in each commitment:
@@ -52,5 +57,3 @@ and if you want to get back all the modifications to the last snapshot, use:
 ```
 git checkout <file name>
 ```
-
-
