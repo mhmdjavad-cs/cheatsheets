@@ -54,3 +54,13 @@ git checkout <file name>
 ```
 
 
+### branching
+to create a new branch use:
+```
+git branch <branch name>
+```
+to switch to another branch after its creation use:
+```
+git checkout <branch name>
+```
+
