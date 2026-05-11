@@ -64,3 +64,7 @@ to switch to another branch after its creation use:
 git checkout <branch name>
 ```
 
+to create a brach and right after that, checkout to it, you can use:
+```
+git checkout -b <branch name>
+```
