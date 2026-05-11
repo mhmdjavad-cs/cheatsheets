@@ -35,8 +35,19 @@ git log
 
 just want to see the last like 3 commitments? use:
 ```
-git show -3
+git log -3
 ```
+
+wanna see the branches? in a graph? use:
+```
+git log --graph
+```
+
+just one see a really brief version of git log? use:
+```
+git log --oneline
+```
+
 
 
 ### show
@@ -90,3 +101,16 @@ when you are done, working with a branch you can delete it useing:
 ```
 git branch -d <branch name>
 ```
+
+
+### interacting with github
+
+to add a new remote we use:
+```
+git remote add <remote name> <remote url>
+```
+
+and to push the project to the origin we use:
+```
+git push -u <remote name> <the branch name>
+
