@@ -113,4 +113,20 @@ git remote add <remote name> <remote url>
 and to push the project to the origin we use:
 ```
 git push -u <remote name> <the branch name>
+```
+
+## fetch
+to chack whether the is a new update in the remote repository that we need to pull, we use the command:
+```
+git fetch
+```
+and then if you use:
+```
+git status
+```
+it will tell you that your local repository is behind the remote one, then you need to pull the changes from the remote repository.
+
+wait wait wait, you shouldn't use git pull, instead you need to use git merge, since you need to merge the remote with your own project!
+
+oh wait again, but if you use pull, it actually does both of this jobs, meaning that first it fetches and then merge automaticlly! ok then just use pull, thats ok.
 
