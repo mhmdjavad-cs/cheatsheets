@@ -57,3 +57,36 @@ and if you want to get back all the modifications to the last snapshot, use:
 ```
 git checkout <file name>
 ```
+
+
+### branching
+to create a new branch use:
+```
+git branch <branch name>
+```
+to switch to another branch after its creation use:
+```
+git checkout <branch name>
+```
+
+to create a brach and right after that, checkout to it, you can use:
+```
+git checkout -b <branch name>
+```
+
+#### merging
+
+now we want to merge the changes to the master branch, what do we do?
+
+first we need to checkout to the master branch, so whenever you want to merge two branches, you need to first checkout to the root which you want to merge with. (remmember this point!)
+
+then we use this command:
+```
+git merge <branch name>
+```
+
+
+when you are done, working with a branch you can delete it useing:
+```
+git branch -d <branch name>
+```
